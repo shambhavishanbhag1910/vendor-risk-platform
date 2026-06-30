@@ -209,11 +209,6 @@ sam deploy --guided -t deployment/aws_sam/template.yaml
 pytest
 ```
 
-## Resume Bullet
-
-```text
-Built an autonomous Vendor Compliance and Risk Assessment Agent using multi-agent workflow orchestration, RAG-style contract retrieval, compliance-rule evaluation, supplier risk scoring, human-in-the-loop gating, markdown report generation, and Streamlit UI to automate first-level vendor onboarding decisions.
-```
 
 ## Disclaimer
 
