@@ -1,0 +1,7 @@
+Review vendor V001 and tell me if we should approve, reject, or escalate.
+Review vendor V002 and identify contract compliance gaps.
+Assess Delta Metals supplier risk and escalation requirement.
+Does Beta Electronics have cybersecurity incident notification clause?
+Which vendor has the highest compliance risk?
+Which vendor should be blocked due to critical risk?
+Generate a vendor onboarding recommendation for Alpha Components.

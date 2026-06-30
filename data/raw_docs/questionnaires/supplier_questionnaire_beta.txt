@@ -1,0 +1,10 @@
+Vendor ID: V002
+Beta Electronics Supplier Questionnaire
+
+ISO 9001 certification: In progress
+Cybersecurity incident response procedure: Partial
+Insurance proof available: Not provided
+ESG policy: Partial
+Forced labor policy: Not clearly documented
+Open audit findings: 4
+Business continuity plan: Partial
