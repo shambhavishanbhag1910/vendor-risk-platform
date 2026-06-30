@@ -1,0 +1,56 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Autonomous Vendor Compliance Risk Agent starter AWS skeleton
+Globals:
+  Function:
+    Runtime: python3.11
+    Timeout: 60
+    MemorySize: 256
+Resources:
+  VendorRawBucket:
+    Type: AWS::S3::Bucket
+  IngestionQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      VisibilityTimeout: 120
+  IngestionLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../../src/aws/
+      Handler: lambda_ingest.handler
+      Policies:
+        - S3ReadPolicy:
+            BucketName: !Ref VendorRawBucket
+        - S3WritePolicy:
+            BucketName: !Ref VendorRawBucket
+        - SQSPollerPolicy:
+            QueueName: !GetAtt IngestionQueue.QueueName
+      Environment:
+        Variables:
+          PROCESSED_PREFIX: processed/
+      Events:
+        QueueEvent:
+          Type: SQS
+          Properties:
+            Queue: !GetAtt IngestionQueue.Arn
+            BatchSize: 5
+  QueryLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../../src/aws/
+      Handler: lambda_query.handler
+      Policies:
+        - AWSLambdaBasicExecutionRole
+      Events:
+        QueryApi:
+          Type: Api
+          Properties:
+            Path: /query
+            Method: post
+Outputs:
+  BucketName:
+    Value: !Ref VendorRawBucket
+  IngestionQueueUrl:
+    Value: !Ref IngestionQueue
+  QueryApiUrl:
+    Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.amazonaws.com/Prod/query"

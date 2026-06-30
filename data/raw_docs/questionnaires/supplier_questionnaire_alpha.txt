@@ -1,0 +1,10 @@
+Vendor ID: V001
+Alpha Components Supplier Questionnaire
+
+ISO 9001 certification: Yes
+Cybersecurity incident response procedure: Yes
+Insurance proof available: Yes
+ESG policy: Yes
+Forced labor policy: Yes
+Open audit findings: 1
+Business continuity plan: Yes

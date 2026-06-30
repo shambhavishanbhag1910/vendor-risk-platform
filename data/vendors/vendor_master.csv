@@ -1,0 +1,4 @@
+vendor_id,vendor_name,country,category,annual_spend_usd,criticality
+V001,Alpha Components,India,Casting,2500000,High
+V002,Beta Electronics,Vietnam,Electronics,900000,Medium
+V003,Delta Metals,China,Raw Material,4200000,High

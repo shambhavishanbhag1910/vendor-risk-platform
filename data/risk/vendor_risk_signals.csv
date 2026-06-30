@@ -1,0 +1,4 @@
+vendor_id,on_time_delivery_pct,defect_rate_pct,open_audit_findings,financial_risk_score,esg_risk_score
+V001,92,1.8,1,35,40
+V002,84,3.9,4,68,72
+V003,78,5.4,6,82,85

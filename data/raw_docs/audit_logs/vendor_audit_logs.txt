@@ -1,0 +1,10 @@
+Vendor Audit Log Summary
+
+V001 Alpha Components:
+Last audit found one minor documentation gap. Corrective action was submitted and accepted. No critical quality or ESG issues were found.
+
+V002 Beta Electronics:
+Audit identified four open findings. Two findings relate to incomplete process control documentation. One finding relates to missing insurance evidence. One finding relates to incomplete cybersecurity notification procedure.
+
+V003 Delta Metals:
+Audit identified six open findings. Issues include missing quality certification, poor corrective action closure, lack of ESG evidence, missing forced labor policy, late delivery history, and repeated material quality complaints.

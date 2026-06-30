@@ -1,0 +1,12 @@
+Vendor ID: V003
+Vendor Name: Delta Metals
+Document Type: Supplier Contract
+
+Delta Metals supplies raw material and casting inputs for manufacturing operations.
+The supplier shall follow local laws and provide material certificates when available.
+The contract does not mention ISO 9001 certification or equivalent quality certification.
+The contract does not specify liability insurance coverage.
+The contract does not mention cybersecurity incident notification.
+The contract does not include forced labor or ethical sourcing language.
+The delivery penalty clause is vague and only states that delays will be mutually discussed.
+The buyer termination rights are not clearly defined for repeated non-compliance or audit failure.

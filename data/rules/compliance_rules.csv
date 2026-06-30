@@ -1,0 +1,8 @@
+rule_id,category,requirement,keywords,criticality
+R001,Insurance,Supplier must maintain minimum product liability insurance.,insurance|liability insurance|coverage,High
+R002,Cybersecurity,Supplier must notify cybersecurity incidents within a defined timeline.,cybersecurity incident|data breach|unauthorized access|notify,High
+R003,ESG,Supplier must comply with ethical sourcing and forced labor regulations.,forced labor|ethical sourcing|anti-bribery|anti-corruption|ESG,High
+R004,Quality,Supplier must maintain ISO 9001 or equivalent quality certification.,ISO 9001|quality certification|quality management,Medium
+R005,Delivery,Contract must define delivery delay penalties or service credits.,delivery delay|penalty|service credit,Medium
+R006,Confidentiality,Contract must include confidentiality obligations.,confidential|confidentiality|disclose,Medium
+R007,Termination,Buyer must have termination rights for breach or repeated non-compliance.,terminate|termination|breach|non-compliance,High

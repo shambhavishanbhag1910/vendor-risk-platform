@@ -1,0 +1,11 @@
+Vendor ID: V001
+Vendor Name: Alpha Components
+Document Type: Supplier Contract
+
+Alpha Components shall maintain ISO 9001 certification or equivalent quality management certification throughout the contract term.
+The supplier shall maintain product liability insurance of at least USD 2 million and provide evidence of coverage annually.
+The supplier shall notify the buyer within 48 hours of any cybersecurity incident, data breach, or unauthorized access affecting buyer data.
+The supplier shall comply with anti-bribery, anti-corruption, ethical sourcing, and forced labor regulations.
+Delivery delay beyond 7 business days may result in service credit or penalty as defined in the purchase agreement.
+The supplier shall protect confidential buyer information and shall not disclose such information without written approval.
+The buyer may terminate the contract for repeated quality failure, compliance breach, or unresolved audit finding.

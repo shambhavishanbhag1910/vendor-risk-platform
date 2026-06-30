@@ -1,0 +1,12 @@
+Vendor ID: V002
+Vendor Name: Beta Electronics
+Document Type: Supplier Contract
+
+Beta Electronics agrees to supply electronic control modules according to purchase order requirements.
+The supplier will make reasonable efforts to maintain quality systems. Quality certification may be provided upon request.
+The supplier agrees to keep buyer information confidential.
+Delivery delays will be discussed between both parties in good faith.
+The contract does not clearly specify minimum product liability insurance amount.
+The contract does not define a specific cybersecurity incident notification timeline.
+The contract does not clearly describe forced labor, ethical sourcing, or ESG compliance requirements.
+The buyer may request corrective actions for repeated quality concerns.
